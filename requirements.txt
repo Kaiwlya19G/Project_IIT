@@ -1,0 +1,6 @@
+pathway
+pandas
+numpy
+sentence-transformers
+torch
+langchain-text-splitters
